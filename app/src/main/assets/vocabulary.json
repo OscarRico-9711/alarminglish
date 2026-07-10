@@ -1,0 +1,2018 @@
+[
+  {
+    "word": "accomplish",
+    "type": "word",
+    "correct": "lograr",
+    "level": "B2",
+    "hint": "to successfully complete something",
+    "options": [
+      "renombrado",
+      "lograr",
+      "dar el maximo esfuerzo",
+      "tomar con escepticismo"
+    ],
+    "example": "She worked hard to accomplish her goal before the end of the year."
+  },
+  {
+    "word": "adverse",
+    "type": "word",
+    "correct": "adverso",
+    "level": "C1",
+    "hint": "unfavorable or harmful",
+    "options": [
+      "minucioso",
+      "adverso",
+      "pensar detenidamente",
+      "agotar"
+    ],
+    "example": "The medicine can have adverse effects if you take too much."
+  },
+  {
+    "word": "advocate",
+    "type": "word",
+    "correct": "defender",
+    "level": "C1",
+    "hint": "to publicly support a cause",
+    "options": [
+      "sacrificar a alguien para salvarse",
+      "dicho eso",
+      "revelar",
+      "defender"
+    ],
+    "example": "Many teachers advocate for smaller classes and better materials."
+  },
+  {
+    "word": "allege",
+    "type": "word",
+    "correct": "alegar",
+    "level": "C1",
+    "hint": "to claim without proof",
+    "options": [
+      "abarcar mas de lo que puedes",
+      "alegar",
+      "lograr",
+      "florecer"
+    ],
+    "example": "The report alleges that the company ignored safety rules."
+  },
+  {
+    "word": "assess",
+    "type": "word",
+    "correct": "evaluar",
+    "level": "B2",
+    "hint": "to evaluate or estimate",
+    "options": [
+      "perseguir",
+      "factible",
+      "reaccionar con furia",
+      "evaluar"
+    ],
+    "example": "We need to assess the damage before we make a decision."
+  },
+  {
+    "word": "assume",
+    "type": "word",
+    "correct": "asumir",
+    "level": "B2",
+    "hint": "to suppose without proof",
+    "options": [
+      "agarrarle la onda",
+      "trasnochar trabajando",
+      "te toca actuar a ti",
+      "asumir"
+    ],
+    "example": "Do not assume he is angry just because he is quiet."
+  },
+  {
+    "word": "commit",
+    "type": "word",
+    "correct": "comprometerse",
+    "level": "B2",
+    "hint": "to dedicate to a cause or action",
+    "options": [
+      "revelar",
+      "elaborar",
+      "comprometerse",
+      "dar el maximo esfuerzo"
+    ],
+    "example": "If you commit to the plan, you have to show up every day."
+  },
+  {
+    "word": "comply",
+    "type": "word",
+    "correct": "cumplir",
+    "level": "B2",
+    "hint": "to follow a rule or order",
+    "options": [
+      "cumplir",
+      "sin embargo",
+      "pagar con la misma moneda",
+      "dos son responsables"
+    ],
+    "example": "All employees must comply with the new security policy."
+  },
+  {
+    "word": "convey",
+    "type": "word",
+    "correct": "transmitir",
+    "level": "B2",
+    "hint": "to communicate or transport",
+    "options": [
+      "una bendicion disfrazada",
+      "estar resentido",
+      "transmitir",
+      "cifra aproximada"
+    ],
+    "example": "Her voice conveyed sadness even though she tried to smile."
+  },
+  {
+    "word": "diligent",
+    "type": "word",
+    "correct": "diligente",
+    "level": "C1",
+    "hint": "hardworking and careful",
+    "options": [
+      "reacio",
+      "pasar por mil trabas",
+      "destacar o escoger a uno",
+      "diligente"
+    ],
+    "example": "He is a diligent student who reviews his notes every night."
+  },
+  {
+    "word": "disclose",
+    "type": "word",
+    "correct": "revelar",
+    "level": "C1",
+    "hint": "to reveal or make known",
+    "options": [
+      "una bendicion disfrazada",
+      "lograr",
+      "revelar",
+      "siendo justos"
+    ],
+    "example": "The company refused to disclose the details of the agreement."
+  },
+  {
+    "word": "distinct",
+    "type": "word",
+    "correct": "distinto",
+    "level": "B2",
+    "hint": "clearly different or noticeable",
+    "options": [
+      "distinto",
+      "factible",
+      "desencadenar",
+      "transmitir"
+    ],
+    "example": "The two songs have distinct styles and very different rhythms."
+  },
+  {
+    "word": "elaborate",
+    "type": "word",
+    "correct": "elaborar",
+    "level": "C1",
+    "hint": "detailed and complex",
+    "options": [
+      "cumplir",
+      "elaborar",
+      "desencadenar",
+      "caer mal o irritar"
+    ],
+    "example": "Could you elaborate on your answer and give us more detail?"
+  },
+  {
+    "word": "embrace",
+    "type": "word",
+    "correct": "abrazar",
+    "level": "B2",
+    "hint": "to hug or accept willingly",
+    "options": [
+      "eliminar gradualmente",
+      "desarrollar con mas detalle",
+      "abrazar",
+      "asumir"
+    ],
+    "example": "The team decided to embrace the new technology instead of resisting it."
+  },
+  {
+    "word": "emerge",
+    "type": "word",
+    "correct": "surgir",
+    "level": "C1",
+    "hint": "to come out from something",
+    "options": [
+      "restar importancia",
+      "surgir",
+      "reacio",
+      "saturado de trabajo"
+    ],
+    "example": "New evidence began to emerge during the investigation."
+  },
+  {
+    "word": "emphasis",
+    "type": "word",
+    "correct": "enfasis",
+    "level": "B2",
+    "hint": "special importance or focus",
+    "options": [
+      "enfasis",
+      "hacer trampa para ahorrar",
+      "elaborar",
+      "presionar o acercarse amenazadoramente"
+    ],
+    "example": "The course places a strong emphasis on speaking practice."
+  },
+  {
+    "word": "encounter",
+    "type": "word",
+    "correct": "encontrarse con",
+    "level": "B2",
+    "hint": "to meet unexpectedly",
+    "options": [
+      "reacio",
+      "tomar el control",
+      "reaccionar con furia",
+      "encontrarse con"
+    ],
+    "example": "You may encounter problems when you install the update."
+  },
+  {
+    "word": "feasible",
+    "type": "word",
+    "correct": "factible",
+    "level": "C1",
+    "hint": "possible to do easily",
+    "options": [
+      "rematar la situacion",
+      "factible",
+      "hablar con sinceridad",
+      "cambiar de opinion"
+    ],
+    "example": "The idea sounds good, but it may not be feasible with our budget."
+  },
+  {
+    "word": "flourish",
+    "type": "word",
+    "correct": "florecer",
+    "level": "C1",
+    "hint": "to grow or succeed strongly",
+    "options": [
+      "en el aire / sin decidir",
+      "apegarse a",
+      "estar de acuerdo",
+      "florecer"
+    ],
+    "example": "Small businesses can flourish when the local economy is strong."
+  },
+  {
+    "word": "foster",
+    "type": "word",
+    "correct": "fomentar",
+    "level": "C1",
+    "hint": "to encourage or promote growth",
+    "options": [
+      "eliminar gradualmente",
+      "superar",
+      "revelar",
+      "fomentar"
+    ],
+    "example": "Good leaders foster trust by listening to their teams."
+  },
+  {
+    "word": "grasp",
+    "type": "word",
+    "correct": "agarrar",
+    "level": "B2",
+    "hint": "to hold tightly or understand",
+    "options": [
+      "pensar detenidamente",
+      "agarrar",
+      "sacar apenas lo suficiente",
+      "fomentar"
+    ],
+    "example": "It took me a while to grasp the main idea of the lecture."
+  },
+  {
+    "word": "highlight",
+    "type": "word",
+    "correct": "resaltar",
+    "level": "B2",
+    "hint": "to emphasize or make prominent",
+    "options": [
+      "enfasis",
+      "revelar el secreto",
+      "resaltar",
+      "lograr algo dificil"
+    ],
+    "example": "The report highlights the need for better training."
+  },
+  {
+    "word": "imply",
+    "type": "word",
+    "correct": "insinuar",
+    "level": "B2",
+    "hint": "to suggest without stating directly",
+    "options": [
+      "presion creciente",
+      "dar el maximo esfuerzo",
+      "insinuar",
+      "salir o resultar"
+    ],
+    "example": "Are you trying to imply that I made the mistake on purpose?"
+  },
+  {
+    "word": "interfere",
+    "type": "word",
+    "correct": "interferir",
+    "level": "C1",
+    "hint": "to get in the way of",
+    "options": [
+      "interferir",
+      "te toca actuar a ti",
+      "renombrado",
+      "nutrir"
+    ],
+    "example": "Please do not interfere while I am trying to solve the problem."
+  },
+  {
+    "word": "nevertheless",
+    "type": "word",
+    "correct": "sin embargo",
+    "level": "B2",
+    "hint": "in spite of that; however",
+    "options": [
+      "cambiar de opinion",
+      "sin embargo",
+      "estar de acuerdo",
+      "estar en la misma sintonia"
+    ],
+    "example": "The test was difficult; nevertheless, she passed with a high score."
+  },
+  {
+    "word": "nurture",
+    "type": "word",
+    "correct": "nutrir",
+    "level": "C1",
+    "hint": "to care for and encourage growth",
+    "options": [
+      "no entender lo importante",
+      "pasar por alto sin explicar",
+      "desmayarse",
+      "nutrir"
+    ],
+    "example": "Parents and teachers can nurture a child's love of reading."
+  },
+  {
+    "word": "overall",
+    "type": "word",
+    "correct": "general",
+    "level": "B2",
+    "hint": "considering everything together",
+    "options": [
+      "general",
+      "tomar con escepticismo",
+      "restar importancia",
+      "en el aire / sin decidir"
+    ],
+    "example": "Overall, the project was successful despite a few delays."
+  },
+  {
+    "word": "overcome",
+    "type": "word",
+    "correct": "superar",
+    "level": "B2",
+    "hint": "to succeed in dealing with",
+    "options": [
+      "conseguir apoyo o negocio",
+      "superar",
+      "insinuar",
+      "estar de acuerdo"
+    ],
+    "example": "She had to overcome many obstacles to start her business."
+  },
+  {
+    "word": "prevail",
+    "type": "word",
+    "correct": "prevalecer",
+    "level": "C1",
+    "hint": "to prove more powerful",
+    "options": [
+      "dar el beneficio de la duda",
+      "prevalecer",
+      "distinto",
+      "someterse a"
+    ],
+    "example": "After a long debate, common sense finally prevailed."
+  },
+  {
+    "word": "pursue",
+    "type": "word",
+    "correct": "perseguir",
+    "level": "B2",
+    "hint": "to follow or chase",
+    "options": [
+      "abarcar mas de lo que puedes",
+      "revelar el secreto",
+      "perseguir",
+      "salir o resultar"
+    ],
+    "example": "He moved to Canada to pursue a career in engineering."
+  },
+  {
+    "word": "reluctant",
+    "type": "word",
+    "correct": "reacio",
+    "level": "B2",
+    "hint": "unwilling and hesitant",
+    "options": [
+      "desarrollar con mas detalle",
+      "reacio",
+      "no estar hecho para",
+      "descartar"
+    ],
+    "example": "She was reluctant to share her opinion in front of everyone."
+  },
+  {
+    "word": "renowned",
+    "type": "word",
+    "correct": "renombrado",
+    "level": "C1",
+    "hint": "famous and respected",
+    "options": [
+      "renombrado",
+      "siendo justos",
+      "sin condiciones ocultas",
+      "guardar para una emergencia"
+    ],
+    "example": "The city is renowned for its museums and historic buildings."
+  },
+  {
+    "word": "resemble",
+    "type": "word",
+    "correct": "parecerse a",
+    "level": "B2",
+    "hint": "to look like someone or something",
+    "options": [
+      "reaccionar con furia",
+      "ir directo al grano",
+      "parecerse a",
+      "mandar o tomar las decisiones"
+    ],
+    "example": "The child does not resemble his brother at all."
+  },
+  {
+    "word": "strive",
+    "type": "word",
+    "correct": "esforzarse",
+    "level": "C1",
+    "hint": "to make great effort",
+    "options": [
+      "minucioso",
+      "sin embargo",
+      "estar resentido",
+      "esforzarse"
+    ],
+    "example": "We should always strive to improve our communication skills."
+  },
+  {
+    "word": "thorough",
+    "type": "word",
+    "correct": "minucioso",
+    "level": "B2",
+    "hint": "complete and careful",
+    "options": [
+      "guardar para una emergencia",
+      "sin precedentes",
+      "someterse a",
+      "minucioso"
+    ],
+    "example": "The doctor gave him a thorough examination."
+  },
+  {
+    "word": "trigger",
+    "type": "word",
+    "correct": "desencadenar",
+    "level": "B2",
+    "hint": "to cause something to start",
+    "options": [
+      "nutrir",
+      "desencadenar",
+      "superar",
+      "convencer"
+    ],
+    "example": "A small mistake can trigger a much bigger problem."
+  },
+  {
+    "word": "undergo",
+    "type": "word",
+    "correct": "someterse a",
+    "level": "C1",
+    "hint": "to experience something",
+    "options": [
+      "tragar saliva y afrontar",
+      "hacer la vista gorda",
+      "saturado de trabajo",
+      "someterse a"
+    ],
+    "example": "He will undergo surgery next week."
+  },
+  {
+    "word": "undermine",
+    "type": "word",
+    "correct": "socavar",
+    "level": "C1",
+    "hint": "to weaken gradually",
+    "options": [
+      "socavar",
+      "hacer la vista gorda",
+      "estar alerta y rapido",
+      "saturado de trabajo"
+    ],
+    "example": "Constant criticism can undermine a person's confidence."
+  },
+  {
+    "word": "unprecedented",
+    "type": "word",
+    "correct": "sin precedentes",
+    "level": "C1",
+    "hint": "never done or known before",
+    "options": [
+      "pagar con la misma moneda",
+      "destacar",
+      "saturado de trabajo",
+      "sin precedentes"
+    ],
+    "example": "The company saw unprecedented growth after the product launch."
+  },
+  {
+    "word": "welfare",
+    "type": "word",
+    "correct": "bienestar",
+    "level": "B2",
+    "hint": "well-being and health",
+    "options": [
+      "tosco pero con potencial",
+      "convencer",
+      "leer entre lineas",
+      "bienestar"
+    ],
+    "example": "The new policy focuses on the welfare of children and families."
+  },
+  {
+    "word": "widespread",
+    "type": "word",
+    "correct": "extendido",
+    "level": "B2",
+    "hint": "found in many places",
+    "options": [
+      "extendido",
+      "bienestar",
+      "no entender lo importante",
+      "leer entre lineas"
+    ],
+    "example": "There was widespread support for the new education program."
+  },
+  {
+    "word": "fall apart",
+    "type": "phrasal",
+    "correct": "desmoronarse",
+    "level": "B2",
+    "hint": "break into pieces; lose control",
+    "options": [
+      "resaltar",
+      "tolerar",
+      "desmoronarse",
+      "dar el maximo esfuerzo"
+    ],
+    "example": "Their plan began to fall apart after the first major problem."
+  },
+  {
+    "word": "lay off",
+    "type": "phrasal",
+    "correct": "despedir",
+    "level": "B2",
+    "hint": "dismiss employees",
+    "options": [
+      "lo que pasa es que",
+      "despedir",
+      "apegarse a",
+      "ser menos severo con alguien"
+    ],
+    "example": "The company had to lay off twenty workers during the recession."
+  },
+  {
+    "word": "pass away",
+    "type": "phrasal",
+    "correct": "fallecer",
+    "level": "B2",
+    "hint": "die (polite form)",
+    "options": [
+      "surgir",
+      "saturado de trabajo",
+      "presion creciente",
+      "fallecer"
+    ],
+    "example": "Her grandfather passed away peacefully last night."
+  },
+  {
+    "word": "pass out",
+    "type": "phrasal",
+    "correct": "desmayarse",
+    "level": "B2",
+    "hint": "faint or lose consciousness",
+    "options": [
+      "asumir",
+      "surgir",
+      "desmayarse",
+      "diferenciar"
+    ],
+    "example": "He almost passed out because he had not eaten all day."
+  },
+  {
+    "word": "put up with",
+    "type": "phrasal",
+    "correct": "tolerar",
+    "level": "B2",
+    "hint": "tolerate something annoying",
+    "options": [
+      "dicho eso",
+      "tolerar",
+      "de vez en cuando muy raro",
+      "defender"
+    ],
+    "example": "I do not know how you put up with all that noise."
+  },
+  {
+    "word": "rule out",
+    "type": "phrasal",
+    "correct": "descartar",
+    "level": "C1",
+    "hint": "eliminate as a possibility",
+    "options": [
+      "en el aire / sin decidir",
+      "descartar",
+      "hacer trampa para ahorrar",
+      "presion creciente"
+    ],
+    "example": "The doctor wants to rule out any serious illness."
+  },
+  {
+    "word": "stand out",
+    "type": "phrasal",
+    "correct": "destacar",
+    "level": "B2",
+    "hint": "be noticeably different",
+    "options": [
+      "destacar",
+      "sacrificar a alguien para salvarse",
+      "renombrado",
+      "elaborar"
+    ],
+    "example": "Her presentation really stood out from the others."
+  },
+  {
+    "word": "stick to",
+    "type": "phrasal",
+    "correct": "apegarse a",
+    "level": "B2",
+    "hint": "follow without changing",
+    "options": [
+      "apegarse a",
+      "alegar",
+      "hacer todo lo posible",
+      "sin condiciones ocultas"
+    ],
+    "example": "Try to stick to the budget and avoid unnecessary expenses."
+  },
+  {
+    "word": "take over",
+    "type": "phrasal",
+    "correct": "tomar el control",
+    "level": "B2",
+    "hint": "gain control of",
+    "options": [
+      "encontrarse con",
+      "tomar con escepticismo",
+      "convencer",
+      "tomar el control"
+    ],
+    "example": "She will take over the team while the manager is away."
+  },
+  {
+    "word": "talk into",
+    "type": "phrasal",
+    "correct": "convencer",
+    "level": "B2",
+    "hint": "persuade someone",
+    "options": [
+      "convencer",
+      "muy / abiertamente",
+      "perder la oportunidad",
+      "abarcar mas de lo que puedes"
+    ],
+    "example": "My friends talked me into going to the concert."
+  },
+  {
+    "word": "tell apart",
+    "type": "phrasal",
+    "correct": "diferenciar",
+    "level": "B2",
+    "hint": "distinguish between two",
+    "options": [
+      "tomar el control",
+      "curva de aprendizaje dificil",
+      "diferenciar",
+      "improvisar sobre la marcha"
+    ],
+    "example": "It is hard to tell the twins apart when they wear the same clothes."
+  },
+  {
+    "word": "use up",
+    "type": "phrasal",
+    "correct": "agotar",
+    "level": "B2",
+    "hint": "consume completely",
+    "options": [
+      "agarrar",
+      "agotar",
+      "pasar por mil trabas",
+      "reaccionar con furia"
+    ],
+    "example": "We used up all the milk while making pancakes."
+  },
+  {
+    "word": "a blessing in disguise",
+    "type": "idiom",
+    "correct": "una bendicion disfrazada",
+    "level": "B2",
+    "hint": "bad event with positive outcome",
+    "options": [
+      "mandar o tomar las decisiones",
+      "dicho eso",
+      "una bendicion disfrazada",
+      "improvisar sobre la marcha"
+    ],
+    "example": "Losing that job was a blessing in disguise because I found a better one."
+  },
+  {
+    "word": "add insult to injury",
+    "type": "idiom",
+    "correct": "rematar la situacion",
+    "level": "B2",
+    "hint": "make a bad situation worse",
+    "options": [
+      "interes personal de por medio",
+      "rematar la situacion",
+      "socavar",
+      "sacrificar a alguien para salvarse"
+    ],
+    "example": "To add insult to injury, they charged me a fee after losing my package."
+  },
+  {
+    "word": "bite the bullet",
+    "type": "idiom",
+    "correct": "tragar saliva y afrontar",
+    "level": "B2",
+    "hint": "face pain or difficulty bravely",
+    "options": [
+      "muy / abiertamente",
+      "prevalecer",
+      "tragar saliva y afrontar",
+      "reaccionar con furia"
+    ],
+    "example": "I hate going to the dentist, but I need to bite the bullet and make an appointment."
+  },
+  {
+    "word": "burn the midnight oil",
+    "type": "idiom",
+    "correct": "trasnochar trabajando",
+    "level": "C1",
+    "hint": "work late into the night",
+    "options": [
+      "por muy poco",
+      "trasnochar trabajando",
+      "guardar para una emergencia",
+      "te toca actuar a ti"
+    ],
+    "example": "She burned the midnight oil to finish the report before Friday."
+  },
+  {
+    "word": "cut corners",
+    "type": "idiom",
+    "correct": "hacer trampa para ahorrar",
+    "level": "B2",
+    "hint": "do something poorly to save time/money",
+    "options": [
+      "minucioso",
+      "tosco pero con potencial",
+      "haz lo tuyo / se tu mismo",
+      "hacer trampa para ahorrar"
+    ],
+    "example": "Do not cut corners when you are checking the safety equipment."
+  },
+  {
+    "word": "cut someone some slack",
+    "type": "idiom",
+    "correct": "ser menos severo con alguien",
+    "level": "B2",
+    "hint": "be less strict with someone",
+    "options": [
+      "tomar con escepticismo",
+      "ser menos severo con alguien",
+      "dar el maximo esfuerzo",
+      "distinto"
+    ],
+    "example": "Cut him some slack; he is still learning how the job works."
+  },
+  {
+    "word": "get the ball rolling",
+    "type": "idiom",
+    "correct": "poner en marcha",
+    "level": "B2",
+    "hint": "start a process or activity",
+    "options": [
+      "poner en marcha",
+      "reacio",
+      "si no queda otra",
+      "alegar"
+    ],
+    "example": "Let's get the ball rolling by choosing a date for the meeting."
+  },
+  {
+    "word": "go the extra mile",
+    "type": "idiom",
+    "correct": "dar el maximo esfuerzo",
+    "level": "B2",
+    "hint": "do more than expected",
+    "options": [
+      "tomar medidas duras contra",
+      "dar el maximo esfuerzo",
+      "dos son responsables",
+      "robar el protagonismo"
+    ],
+    "example": "She always goes the extra mile to help her customers."
+  },
+  {
+    "word": "it takes two to tango",
+    "type": "idiom",
+    "correct": "dos son responsables",
+    "level": "B2",
+    "hint": "both sides responsible",
+    "options": [
+      "transmitir",
+      "caer mal o irritar",
+      "de la nada / inesperadamente",
+      "dos son responsables"
+    ],
+    "example": "Do not blame only one person; it takes two to tango."
+  },
+  {
+    "word": "let the cat out of the bag",
+    "type": "idiom",
+    "correct": "revelar un secreto sin querer",
+    "level": "B2",
+    "hint": "reveal a secret unintentionally",
+    "options": [
+      "revelar un secreto sin querer",
+      "ponerse serio a trabajar",
+      "abrazar",
+      "sacar apenas lo suficiente"
+    ],
+    "example": "He let the cat out of the bag and told everyone about the surprise party."
+  },
+  {
+    "word": "miss the boat",
+    "type": "idiom",
+    "correct": "perder la oportunidad",
+    "level": "B2",
+    "hint": "miss an opportunity",
+    "options": [
+      "ponerse serio a trabajar",
+      "guardar para una emergencia",
+      "perder la oportunidad",
+      "abarcar mas de lo que puedes"
+    ],
+    "example": "If you wait too long to apply, you might miss the boat."
+  },
+  {
+    "word": "nip it in the bud",
+    "type": "idiom",
+    "correct": "cortar de raiz",
+    "level": "C1",
+    "hint": "stop a problem at an early stage",
+    "options": [
+      "surgir",
+      "cortar de raiz",
+      "tolerar",
+      "reprimir o controlar con dureza"
+    ],
+    "example": "We need to nip this problem in the bud before it gets worse."
+  },
+  {
+    "word": "on the ball",
+    "type": "idiom",
+    "correct": "estar alerta y rapido",
+    "level": "B2",
+    "hint": "alert and quick to understand",
+    "options": [
+      "agotar",
+      "desarrollar con mas detalle",
+      "resolver negociando",
+      "estar alerta y rapido"
+    ],
+    "example": "Our new assistant is really on the ball and catches every detail."
+  },
+  {
+    "word": "once in a blue moon",
+    "type": "idiom",
+    "correct": "de vez en cuando muy raro",
+    "level": "B2",
+    "hint": "very rarely",
+    "options": [
+      "de vez en cuando muy raro",
+      "agarrar",
+      "no entender lo importante",
+      "conseguir apoyo o negocio"
+    ],
+    "example": "I only eat fast food once in a blue moon."
+  },
+  {
+    "word": "play it by ear",
+    "type": "idiom",
+    "correct": "improvisar sobre la marcha",
+    "level": "B2",
+    "hint": "improvise; decide as you go",
+    "options": [
+      "enfrentarse a un obstaculo",
+      "improvisar sobre la marcha",
+      "te toca actuar a ti",
+      "estar en la misma sintonia"
+    ],
+    "example": "We do not have a fixed plan, so we will play it by ear."
+  },
+  {
+    "word": "see eye to eye",
+    "type": "idiom",
+    "correct": "estar de acuerdo",
+    "level": "B2",
+    "hint": "agree fully with someone",
+    "options": [
+      "estar de acuerdo",
+      "bienestar",
+      "perder la oportunidad",
+      "sin condiciones ocultas"
+    ],
+    "example": "They do not see eye to eye on how to spend the money."
+  },
+  {
+    "word": "sit on the fence",
+    "type": "idiom",
+    "correct": "no tomar partido",
+    "level": "C1",
+    "hint": "avoid taking sides",
+    "options": [
+      "curva de aprendizaje dificil",
+      "no tomar partido",
+      "superar",
+      "reprimir o controlar con dureza"
+    ],
+    "example": "You cannot sit on the fence forever; you need to make a decision."
+  },
+  {
+    "word": "spill the beans",
+    "type": "idiom",
+    "correct": "revelar el secreto",
+    "level": "B2",
+    "hint": "reveal secret information",
+    "options": [
+      "revelar el secreto",
+      "al dia / bien informado",
+      "dar el beneficio de la duda",
+      "reacio"
+    ],
+    "example": "Please do not spill the beans about the wedding plans."
+  },
+  {
+    "word": "steal someone's thunder",
+    "type": "idiom",
+    "correct": "robar el protagonismo",
+    "level": "C1",
+    "hint": "take credit from someone",
+    "options": [
+      "dos son responsables",
+      "general",
+      "robar el protagonismo",
+      "mantener la moral alta"
+    ],
+    "example": "I did not want to steal her thunder, so I waited to share my news."
+  },
+  {
+    "word": "take it with a grain of salt",
+    "type": "idiom",
+    "correct": "tomar con escepticismo",
+    "level": "C1",
+    "hint": "be skeptical about something",
+    "options": [
+      "si no queda otra",
+      "no entender lo importante",
+      "tomar con escepticismo",
+      "pasar por mil trabas"
+    ],
+    "example": "He exaggerates a lot, so take his story with a grain of salt."
+  },
+  {
+    "word": "the ball is in your court",
+    "type": "idiom",
+    "correct": "te toca actuar a ti",
+    "level": "B2",
+    "hint": "it's your turn to act",
+    "options": [
+      "lograr",
+      "te toca actuar a ti",
+      "un poco / discretamente",
+      "por si sirve de algo"
+    ],
+    "example": "I sent you the contract, so now the ball is in your court."
+  },
+  {
+    "word": "when pigs fly",
+    "type": "idiom",
+    "correct": "cuando las ranas crien pelo",
+    "level": "B2",
+    "hint": "something that will never happen",
+    "options": [
+      "cuando las ranas crien pelo",
+      "abarcar mas de lo que puedes",
+      "pagar con la misma moneda",
+      "no estar hecho para"
+    ],
+    "example": "He said he would clean his room when pigs fly."
+  },
+  {
+    "word": "don't count your chickens before they hatch",
+    "type": "idiom",
+    "correct": "no cantes victoria antes de tiempo",
+    "level": "B2",
+    "hint": "don't assume success yet",
+    "options": [
+      "tosco pero con potencial",
+      "si no queda otra",
+      "no cantes victoria antes de tiempo",
+      "elaborar"
+    ],
+    "example": "You might get the job, but do not count your chickens before they hatch."
+  },
+  {
+    "word": "don't put all your eggs in one basket",
+    "type": "idiom",
+    "correct": "no apostar todo a una sola opcion",
+    "level": "B2",
+    "hint": "don't risk everything on one plan",
+    "options": [
+      "agarrar",
+      "no apostar todo a una sola opcion",
+      "no pasa nada",
+      "leer entre lineas"
+    ],
+    "example": "Invest in different companies; do not put all your eggs in one basket."
+  },
+  {
+    "word": "get a taste of your own medicine",
+    "type": "idiom",
+    "correct": "pagar con la misma moneda",
+    "level": "C1",
+    "hint": "treated as you treat others",
+    "options": [
+      "una decision dificil",
+      "poner en marcha",
+      "asumir",
+      "pagar con la misma moneda"
+    ],
+    "example": "After teasing everyone for weeks, he finally got a taste of his own medicine."
+  },
+  {
+    "word": "give someone the benefit of the doubt",
+    "type": "idiom",
+    "correct": "dar el beneficio de la duda",
+    "level": "B2",
+    "hint": "believe someone despite doubts",
+    "options": [
+      "leer entre lineas",
+      "despedir",
+      "un poco / discretamente",
+      "dar el beneficio de la duda"
+    ],
+    "example": "She was late once, so I decided to give her the benefit of the doubt."
+  },
+  {
+    "word": "have a change of heart",
+    "type": "idiom",
+    "correct": "cambiar de opinion",
+    "level": "B2",
+    "hint": "change opinion or feeling",
+    "options": [
+      "resolver negociando",
+      "cambiar de opinion",
+      "despedir",
+      "transmitir"
+    ],
+    "example": "He planned to quit, but he had a change of heart after talking to his boss."
+  },
+  {
+    "word": "keep your chin up",
+    "type": "idiom",
+    "correct": "mantener la moral alta",
+    "level": "B2",
+    "hint": "stay positive in adversity",
+    "options": [
+      "sin precedentes",
+      "mantener la moral alta",
+      "una decision dificil",
+      "abarcar mas de lo que puedes"
+    ],
+    "example": "Keep your chin up; one bad interview does not mean you failed."
+  },
+  {
+    "word": "out of the blue",
+    "type": "idiom",
+    "correct": "de la nada / inesperadamente",
+    "level": "B2",
+    "hint": "suddenly and unexpectedly",
+    "options": [
+      "cambiar de opinion",
+      "de la nada / inesperadamente",
+      "dos son responsables",
+      "cuando las ranas crien pelo"
+    ],
+    "example": "She called me out of the blue after five years."
+  },
+  {
+    "word": "save something for a rainy day",
+    "type": "idiom",
+    "correct": "guardar para una emergencia",
+    "level": "B2",
+    "hint": "save for future needs",
+    "options": [
+      "en el aire / sin decidir",
+      "perseguir",
+      "fomentar",
+      "guardar para una emergencia"
+    ],
+    "example": "I save part of every paycheck for a rainy day."
+  },
+  {
+    "word": "the best of both worlds",
+    "type": "idiom",
+    "correct": "lo mejor de ambos mundos",
+    "level": "B2",
+    "hint": "enjoy two different advantages",
+    "options": [
+      "perder la oportunidad",
+      "lo mejor de ambos mundos",
+      "no estar hecho para",
+      "te toca actuar a ti"
+    ],
+    "example": "Working from home gives me the best of both worlds: flexibility and a steady job."
+  },
+  {
+    "word": "turn a blind eye",
+    "type": "idiom",
+    "correct": "hacer la vista gorda",
+    "level": "B2",
+    "hint": "ignore deliberately",
+    "options": [
+      "hacer la vista gorda",
+      "presionar o acercarse amenazadoramente",
+      "volver al punto de partida",
+      "una bendicion disfrazada"
+    ],
+    "example": "The manager turned a blind eye to the small mistakes."
+  },
+  {
+    "word": "up in the air",
+    "type": "idiom",
+    "correct": "en el aire / sin decidir",
+    "level": "B2",
+    "hint": "uncertain; not decided",
+    "options": [
+      "elaborar",
+      "en el aire / sin decidir",
+      "curva de aprendizaje dificil",
+      "salir o resultar"
+    ],
+    "example": "Our travel plans are still up in the air."
+  },
+  {
+    "word": "bear down on",
+    "type": "phrasal",
+    "correct": "presionar o acercarse amenazadoramente",
+    "level": "C1",
+    "hint": "to move toward or pressure with force",
+    "options": [
+      "hacer la vista gorda",
+      "revelar",
+      "presionar o acercarse amenazadoramente",
+      "tragar saliva y afrontar"
+    ],
+    "example": "The police began to bear down on the suspects after finding new evidence."
+  },
+  {
+    "word": "brush up on",
+    "type": "phrasal",
+    "correct": "repasar para mejorar",
+    "level": "B2",
+    "hint": "to review and improve a skill",
+    "options": [
+      "fallecer",
+      "sin condiciones ocultas",
+      "repasar para mejorar",
+      "dar el maximo esfuerzo"
+    ],
+    "example": "I need to brush up on my Spanish before the trip."
+  },
+  {
+    "word": "clamp down on",
+    "type": "phrasal",
+    "correct": "tomar medidas duras contra",
+    "level": "C1",
+    "hint": "to enforce rules more strictly",
+    "options": [
+      "tomar medidas duras contra",
+      "dar el beneficio de la duda",
+      "al dia / bien informado",
+      "tosco pero con potencial"
+    ],
+    "example": "The school decided to clamp down on cheating during exams."
+  },
+  {
+    "word": "come up against",
+    "type": "phrasal",
+    "correct": "enfrentarse a un obstaculo",
+    "level": "C1",
+    "hint": "to face a problem or opposition",
+    "options": [
+      "enfrentarse a un obstaculo",
+      "muy / abiertamente",
+      "por si sirve de algo",
+      "no apostar todo a una sola opcion"
+    ],
+    "example": "We came up against several problems while building the app."
+  },
+  {
+    "word": "crack down on",
+    "type": "phrasal",
+    "correct": "reprimir o controlar con dureza",
+    "level": "C1",
+    "hint": "to act strictly against illegal behavior",
+    "options": [
+      "factible",
+      "resolver negociando",
+      "reprimir o controlar con dureza",
+      "prevalecer"
+    ],
+    "example": "The city is cracking down on illegal parking downtown."
+  },
+  {
+    "word": "drum up",
+    "type": "phrasal",
+    "correct": "conseguir apoyo o negocio",
+    "level": "C1",
+    "hint": "to generate support, interest, or business",
+    "options": [
+      "conseguir apoyo o negocio",
+      "por muy poco",
+      "cortar de raiz",
+      "minucioso"
+    ],
+    "example": "The team tried to drum up support for the charity event."
+  },
+  {
+    "word": "eke out",
+    "type": "phrasal",
+    "correct": "sacar apenas lo suficiente",
+    "level": "C1",
+    "hint": "to obtain with difficulty",
+    "options": [
+      "sacar apenas lo suficiente",
+      "estar en la misma sintonia",
+      "agarrar",
+      "distinto"
+    ],
+    "example": "They managed to eke out a living by selling food on the street."
+  },
+  {
+    "word": "flesh out",
+    "type": "phrasal",
+    "correct": "desarrollar con mas detalle",
+    "level": "C1",
+    "hint": "to add details to an idea",
+    "options": [
+      "diligente",
+      "desarrollar con mas detalle",
+      "asi de memoria",
+      "destacar"
+    ],
+    "example": "The idea is good, but we need to flesh it out before presenting it."
+  },
+  {
+    "word": "gloss over",
+    "type": "phrasal",
+    "correct": "pasar por alto sin explicar",
+    "level": "C1",
+    "hint": "to avoid discussing something seriously",
+    "options": [
+      "revelar",
+      "restar importancia",
+      "dejarlo para otra ocasion",
+      "pasar por alto sin explicar"
+    ],
+    "example": "He tried to gloss over the mistake instead of explaining it."
+  },
+  {
+    "word": "hammer out",
+    "type": "phrasal",
+    "correct": "resolver negociando",
+    "level": "C1",
+    "hint": "to reach an agreement after effort",
+    "options": [
+      "reacio",
+      "guardar para una emergencia",
+      "resolver negociando",
+      "descartar"
+    ],
+    "example": "The two sides finally hammered out an agreement late last night."
+  },
+  {
+    "word": "iron out",
+    "type": "phrasal",
+    "correct": "resolver detalles o problemas",
+    "level": "B2",
+    "hint": "to fix remaining problems",
+    "options": [
+      "cuando las ranas crien pelo",
+      "un poco / discretamente",
+      "alegar",
+      "resolver detalles o problemas"
+    ],
+    "example": "We still need to iron out a few details before launch."
+  },
+  {
+    "word": "knuckle down",
+    "type": "phrasal",
+    "correct": "ponerse serio a trabajar",
+    "level": "C1",
+    "hint": "to start working seriously",
+    "options": [
+      "ponerse serio a trabajar",
+      "lo mejor de ambos mundos",
+      "pensar detenidamente",
+      "evaluar"
+    ],
+    "example": "You need to knuckle down if you want to pass the final exam."
+  },
+  {
+    "word": "lash out",
+    "type": "phrasal",
+    "correct": "reaccionar con furia",
+    "level": "B2",
+    "hint": "to suddenly criticize or attack",
+    "options": [
+      "parecerse a",
+      "reaccionar con furia",
+      "mantener la moral alta",
+      "presion creciente"
+    ],
+    "example": "He lashed out at his friend because he was under a lot of stress."
+  },
+  {
+    "word": "level with",
+    "type": "phrasal",
+    "correct": "hablar con sinceridad",
+    "level": "C1",
+    "hint": "to be honest with someone",
+    "options": [
+      "no apostar todo a una sola opcion",
+      "hablar con sinceridad",
+      "sin condiciones ocultas",
+      "reacio"
+    ],
+    "example": "I need you to level with me and tell me what really happened."
+  },
+  {
+    "word": "mull over",
+    "type": "phrasal",
+    "correct": "pensar detenidamente",
+    "level": "C1",
+    "hint": "to consider carefully",
+    "options": [
+      "surgir",
+      "ser menos severo con alguien",
+      "revelar",
+      "pensar detenidamente"
+    ],
+    "example": "Take the weekend to mull over the offer before you answer."
+  },
+  {
+    "word": "pan out",
+    "type": "phrasal",
+    "correct": "salir o resultar",
+    "level": "C1",
+    "hint": "to develop in a particular way",
+    "options": [
+      "perder la oportunidad",
+      "bienestar",
+      "repasar para mejorar",
+      "salir o resultar"
+    ],
+    "example": "We will have to wait and see how the plan pans out."
+  },
+  {
+    "word": "phase out",
+    "type": "phrasal",
+    "correct": "eliminar gradualmente",
+    "level": "C1",
+    "hint": "to remove gradually",
+    "options": [
+      "eliminar gradualmente",
+      "haz lo tuyo / se tu mismo",
+      "de la nada / inesperadamente",
+      "desencadenar"
+    ],
+    "example": "The company plans to phase out the old software next year."
+  },
+  {
+    "word": "play down",
+    "type": "phrasal",
+    "correct": "restar importancia",
+    "level": "C1",
+    "hint": "to make something seem less important",
+    "options": [
+      "restar importancia",
+      "nutrir",
+      "cumplir",
+      "de la nada / inesperadamente"
+    ],
+    "example": "The coach tried to play down the team's recent losses."
+  },
+  {
+    "word": "pull off",
+    "type": "phrasal",
+    "correct": "lograr algo dificil",
+    "level": "B2",
+    "hint": "to succeed at something difficult",
+    "options": [
+      "lograr algo dificil",
+      "sacrificar a alguien para salvarse",
+      "de vez en cuando muy raro",
+      "salir o resultar"
+    ],
+    "example": "I cannot believe they pulled off such a difficult project."
+  },
+  {
+    "word": "single out",
+    "type": "phrasal",
+    "correct": "destacar o escoger a uno",
+    "level": "C1",
+    "hint": "to choose one person or thing from a group",
+    "options": [
+      "saturado de trabajo",
+      "lograr",
+      "pensar detenidamente",
+      "destacar o escoger a uno"
+    ],
+    "example": "The teacher did not want to single out one student in front of the class."
+  },
+  {
+    "word": "snowed under",
+    "type": "idiom",
+    "correct": "saturado de trabajo",
+    "level": "C1",
+    "hint": "overwhelmed with work",
+    "options": [
+      "dar el beneficio de la duda",
+      "saturado de trabajo",
+      "por si sirve de algo",
+      "minucioso"
+    ],
+    "example": "I am completely snowed under with emails this week."
+  },
+  {
+    "word": "a tough call",
+    "type": "idiom",
+    "correct": "una decision dificil",
+    "level": "B2",
+    "hint": "a difficult decision",
+    "options": [
+      "someterse a",
+      "pasar por alto sin explicar",
+      "hacer todo lo posible",
+      "una decision dificil"
+    ],
+    "example": "Choosing between the two candidates was a tough call."
+  },
+  {
+    "word": "back to square one",
+    "type": "idiom",
+    "correct": "volver al punto de partida",
+    "level": "B2",
+    "hint": "back to the beginning after failure",
+    "options": [
+      "lograr",
+      "volver al punto de partida",
+      "prevalecer",
+      "fomentar"
+    ],
+    "example": "The client rejected the design, so we are back to square one."
+  },
+  {
+    "word": "bend over backwards",
+    "type": "idiom",
+    "correct": "hacer todo lo posible",
+    "level": "C1",
+    "hint": "to try extremely hard to help",
+    "options": [
+      "esforzarse",
+      "tosco pero con potencial",
+      "hacer todo lo posible",
+      "enfrentarse a un obstaculo"
+    ],
+    "example": "The staff bent over backwards to make the guests comfortable."
+  },
+  {
+    "word": "bite off more than you can chew",
+    "type": "idiom",
+    "correct": "abarcar mas de lo que puedes",
+    "level": "C1",
+    "hint": "to take on too much",
+    "options": [
+      "abarcar mas de lo que puedes",
+      "renombrado",
+      "conseguir apoyo o negocio",
+      "perder la oportunidad"
+    ],
+    "example": "I think I bit off more than I can chew by taking five classes."
+  },
+  {
+    "word": "by the skin of your teeth",
+    "type": "idiom",
+    "correct": "por muy poco",
+    "level": "C1",
+    "hint": "only just; barely",
+    "options": [
+      "por muy poco",
+      "convencer",
+      "agotar",
+      "adverso"
+    ],
+    "example": "He passed the exam by the skin of his teeth."
+  },
+  {
+    "word": "call the shots",
+    "type": "idiom",
+    "correct": "mandar o tomar las decisiones",
+    "level": "C1",
+    "hint": "to be in control",
+    "options": [
+      "mandar o tomar las decisiones",
+      "interferir",
+      "al dia / bien informado",
+      "ponerse serio a trabajar"
+    ],
+    "example": "My boss calls the shots, so I need her approval first."
+  },
+  {
+    "word": "cut to the chase",
+    "type": "idiom",
+    "correct": "ir directo al grano",
+    "level": "B2",
+    "hint": "to get to the main point",
+    "options": [
+      "ir directo al grano",
+      "fomentar",
+      "factible",
+      "sacar apenas lo suficiente"
+    ],
+    "example": "We are short on time, so let me cut to the chase."
+  },
+  {
+    "word": "draw the line",
+    "type": "idiom",
+    "correct": "poner un limite",
+    "level": "B2",
+    "hint": "to set a boundary",
+    "options": [
+      "una decision dificil",
+      "asi de memoria",
+      "poner un limite",
+      "dar el maximo esfuerzo"
+    ],
+    "example": "I can help after work, but I draw the line at answering calls at midnight."
+  },
+  {
+    "word": "get the hang of",
+    "type": "idiom",
+    "correct": "agarrarle la onda",
+    "level": "B2",
+    "hint": "to learn how to do something",
+    "options": [
+      "agarrarle la onda",
+      "curva de aprendizaje dificil",
+      "descartar",
+      "someterse a"
+    ],
+    "example": "After a few lessons, I finally got the hang of driving a manual car."
+  },
+  {
+    "word": "have a chip on your shoulder",
+    "type": "idiom",
+    "correct": "estar resentido",
+    "level": "C1",
+    "hint": "to be easily offended because of resentment",
+    "options": [
+      "de la nada / inesperadamente",
+      "revelar un secreto sin querer",
+      "estar resentido",
+      "dejarlo para otra ocasion"
+    ],
+    "example": "He has a chip on his shoulder because he thinks everyone underestimates him."
+  },
+  {
+    "word": "jump through hoops",
+    "type": "idiom",
+    "correct": "pasar por mil trabas",
+    "level": "C1",
+    "hint": "to do many difficult tasks to get something",
+    "options": [
+      "leer entre lineas",
+      "una decision dificil",
+      "pasar por mil trabas",
+      "improvisar sobre la marcha"
+    ],
+    "example": "We had to jump through hoops just to get the permit approved."
+  },
+  {
+    "word": "miss the point",
+    "type": "idiom",
+    "correct": "no entender lo importante",
+    "level": "B2",
+    "hint": "to fail to understand the main idea",
+    "options": [
+      "no entender lo importante",
+      "lo que pasa es que",
+      "elaborar",
+      "perseguir"
+    ],
+    "example": "You are focusing on the price, but you are missing the point."
+  },
+  {
+    "word": "not cut out for",
+    "type": "idiom",
+    "correct": "no estar hecho para",
+    "level": "C1",
+    "hint": "not naturally suited for something",
+    "options": [
+      "agarrarle la onda",
+      "descartar",
+      "un poco / discretamente",
+      "no estar hecho para"
+    ],
+    "example": "I am not cut out for a job where I sit at a desk all day."
+  },
+  {
+    "word": "on the same page",
+    "type": "idiom",
+    "correct": "estar en la misma sintonia",
+    "level": "B2",
+    "hint": "to have the same understanding",
+    "options": [
+      "saturado de trabajo",
+      "estar en la misma sintonia",
+      "parecerse a",
+      "pasar por alto sin explicar"
+    ],
+    "example": "Before we start, let's make sure everyone is on the same page."
+  },
+  {
+    "word": "read between the lines",
+    "type": "idiom",
+    "correct": "leer entre lineas",
+    "level": "C1",
+    "hint": "to understand the hidden meaning",
+    "options": [
+      "encontrarse con",
+      "no apostar todo a una sola opcion",
+      "sacar apenas lo suficiente",
+      "leer entre lineas"
+    ],
+    "example": "She did not say no directly, but I could read between the lines."
+  },
+  {
+    "word": "rub someone the wrong way",
+    "type": "idiom",
+    "correct": "caer mal o irritar",
+    "level": "C1",
+    "hint": "to annoy someone without intending to",
+    "options": [
+      "dejarlo para otra ocasion",
+      "aliviar un poco",
+      "caer mal o irritar",
+      "alegar"
+    ],
+    "example": "His arrogant tone really rubbed me the wrong way."
+  },
+  {
+    "word": "take the edge off",
+    "type": "idiom",
+    "correct": "aliviar un poco",
+    "level": "C1",
+    "hint": "to make something less intense",
+    "options": [
+      "poner un limite",
+      "descartar",
+      "aliviar un poco",
+      "desmoronarse"
+    ],
+    "example": "A cup of tea helped take the edge off my headache."
+  },
+  {
+    "word": "throw someone under the bus",
+    "type": "idiom",
+    "correct": "sacrificar a alguien para salvarse",
+    "level": "C1",
+    "hint": "to blame someone to protect yourself",
+    "options": [
+      "sacrificar a alguien para salvarse",
+      "reprimir o controlar con dureza",
+      "guardar para una emergencia",
+      "enfrentarse a un obstaculo"
+    ],
+    "example": "He threw his teammate under the bus to avoid taking the blame."
+  },
+  {
+    "word": "up to speed",
+    "type": "idiom",
+    "correct": "al dia / bien informado",
+    "level": "B2",
+    "hint": "fully informed or prepared",
+    "options": [
+      "al dia / bien informado",
+      "insinuar",
+      "interes personal de por medio",
+      "abrazar"
+    ],
+    "example": "It took me a week to get up to speed in my new role."
+  },
+  {
+    "word": "ballpark figure",
+    "type": "expression",
+    "correct": "cifra aproximada",
+    "level": "C1",
+    "hint": "an approximate number",
+    "options": [
+      "cifra aproximada",
+      "pensar detenidamente",
+      "destacar o escoger a uno",
+      "presionar o acercarse amenazadoramente"
+    ],
+    "example": "Can you give me a ballpark figure for the repair cost?"
+  },
+  {
+    "word": "for what it's worth",
+    "type": "expression",
+    "correct": "por si sirve de algo",
+    "level": "C1",
+    "hint": "used before offering an opinion",
+    "options": [
+      "asi de memoria",
+      "tomar con escepticismo",
+      "transmitir",
+      "por si sirve de algo"
+    ],
+    "example": "For what it's worth, I think you handled the situation well."
+  },
+  {
+    "word": "if push comes to shove",
+    "type": "expression",
+    "correct": "si no queda otra",
+    "level": "C1",
+    "hint": "if the situation becomes critical",
+    "options": [
+      "pasar por alto sin explicar",
+      "si no queda otra",
+      "estar alerta y rapido",
+      "enfrentarse a un obstaculo"
+    ],
+    "example": "If push comes to shove, we can stay at my brother's apartment."
+  },
+  {
+    "word": "no strings attached",
+    "type": "expression",
+    "correct": "sin condiciones ocultas",
+    "level": "B2",
+    "hint": "without hidden conditions",
+    "options": [
+      "sin condiciones ocultas",
+      "lograr algo dificil",
+      "cuando las ranas crien pelo",
+      "no apostar todo a una sola opcion"
+    ],
+    "example": "They offered us free tickets with no strings attached."
+  },
+  {
+    "word": "off the top of my head",
+    "type": "expression",
+    "correct": "asi de memoria",
+    "level": "B2",
+    "hint": "without checking carefully",
+    "options": [
+      "asi de memoria",
+      "pasar por mil trabas",
+      "lograr",
+      "socavar"
+    ],
+    "example": "Off the top of my head, I can think of three possible solutions."
+  },
+  {
+    "word": "that being said",
+    "type": "expression",
+    "correct": "dicho eso",
+    "level": "B2",
+    "hint": "used to add a contrasting point",
+    "options": [
+      "no entender lo importante",
+      "dicho eso",
+      "leer entre lineas",
+      "destacar o escoger a uno"
+    ],
+    "example": "The job is stressful; that being said, I really enjoy the team."
+  },
+  {
+    "word": "the thing is",
+    "type": "expression",
+    "correct": "lo que pasa es que",
+    "level": "B2",
+    "hint": "used to introduce the real issue",
+    "options": [
+      "si no queda otra",
+      "lo que pasa es que",
+      "no tomar partido",
+      "agotar"
+    ],
+    "example": "The thing is, I already promised to help my sister tonight."
+  },
+  {
+    "word": "to be fair",
+    "type": "expression",
+    "correct": "siendo justos",
+    "level": "B2",
+    "hint": "used to give balance to an opinion",
+    "options": [
+      "esforzarse",
+      "guardar para una emergencia",
+      "no pasa nada",
+      "siendo justos"
+    ],
+    "example": "To be fair, he warned us that the task would be difficult."
+  },
+  {
+    "word": "you do you",
+    "type": "slang",
+    "correct": "haz lo tuyo / se tu mismo",
+    "level": "C1",
+    "hint": "do what suits you, even if others disagree",
+    "options": [
+      "haz lo tuyo / se tu mismo",
+      "revelar el secreto",
+      "desmayarse",
+      "un poco / discretamente"
+    ],
+    "example": "If you want to wear bright pink shoes to work, you do you."
+  },
+  {
+    "word": "low-key",
+    "type": "slang",
+    "correct": "un poco / discretamente",
+    "level": "B2",
+    "hint": "slightly or secretly",
+    "options": [
+      "lo mejor de ambos mundos",
+      "revelar",
+      "un poco / discretamente",
+      "una decision dificil"
+    ],
+    "example": "I am low-key nervous about meeting her parents tonight."
+  },
+  {
+    "word": "high-key",
+    "type": "slang",
+    "correct": "muy / abiertamente",
+    "level": "B2",
+    "hint": "clearly or strongly",
+    "options": [
+      "asi de memoria",
+      "pensar detenidamente",
+      "muy / abiertamente",
+      "reprimir o controlar con dureza"
+    ],
+    "example": "I high-key want to quit this project and start over."
+  },
+  {
+    "word": "no biggie",
+    "type": "slang",
+    "correct": "no pasa nada",
+    "level": "B2",
+    "hint": "not a big problem",
+    "options": [
+      "tomar medidas duras contra",
+      "cifra aproximada",
+      "no pasa nada",
+      "pensar detenidamente"
+    ],
+    "example": "You forgot to call me back? No biggie, I know you were busy."
+  },
+  {
+    "word": "sketchy",
+    "type": "slang",
+    "correct": "sospechoso o poco confiable",
+    "level": "B2",
+    "hint": "suspicious or unreliable",
+    "options": [
+      "resolver negociando",
+      "sospechoso o poco confiable",
+      "tomar el control",
+      "de la nada / inesperadamente"
+    ],
+    "example": "That website looks sketchy, so do not enter your card number."
+  },
+  {
+    "word": "take a rain check",
+    "type": "expression",
+    "correct": "dejarlo para otra ocasion",
+    "level": "B2",
+    "hint": "to postpone an invitation",
+    "options": [
+      "por si sirve de algo",
+      "dejarlo para otra ocasion",
+      "fomentar",
+      "guardar para una emergencia"
+    ],
+    "example": "I cannot go tonight, but can I take a rain check?"
+  },
+  {
+    "word": "a steep learning curve",
+    "type": "collocation",
+    "correct": "curva de aprendizaje dificil",
+    "level": "C1",
+    "hint": "a difficult process of learning",
+    "options": [
+      "tomar el control",
+      "resolver negociando",
+      "curva de aprendizaje dificil",
+      "ir directo al grano"
+    ],
+    "example": "Starting the new job came with a steep learning curve."
+  },
+  {
+    "word": "a vested interest",
+    "type": "collocation",
+    "correct": "interes personal de por medio",
+    "level": "C1",
+    "hint": "a personal reason to want a result",
+    "options": [
+      "fallecer",
+      "asumir",
+      "dar el beneficio de la duda",
+      "interes personal de por medio"
+    ],
+    "example": "The landlord has a vested interest in keeping the building in good condition."
+  },
+  {
+    "word": "mounting pressure",
+    "type": "collocation",
+    "correct": "presion creciente",
+    "level": "C1",
+    "hint": "increasing pressure",
+    "options": [
+      "salir o resultar",
+      "transmitir",
+      "presion creciente",
+      "asumir"
+    ],
+    "example": "The mayor resigned after weeks of mounting pressure."
+  },
+  {
+    "word": "rough around the edges",
+    "type": "expression",
+    "correct": "tosco pero con potencial",
+    "level": "C1",
+    "hint": "not polished but acceptable",
+    "options": [
+      "diferenciar",
+      "tosco pero con potencial",
+      "una bendicion disfrazada",
+      "reaccionar con furia"
+    ],
+    "example": "The demo is still rough around the edges, but the core idea is strong."
+  }
+]

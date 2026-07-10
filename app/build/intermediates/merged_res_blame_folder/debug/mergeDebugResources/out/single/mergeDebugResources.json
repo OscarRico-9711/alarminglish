@@ -1,0 +1,58 @@
+[
+    {
+        "merged": "com.alarminglish.app-debug-35:/layout_overlay_quiz.xml.flat",
+        "source": "com.alarminglish.app-main-37:/layout/overlay_quiz.xml"
+    },
+    {
+        "merged": "com.alarminglish.app-debug-35:/layout_activity_quiz.xml.flat",
+        "source": "com.alarminglish.app-main-37:/layout/activity_quiz.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.10.2\\com.alarminglish.app-debug-35:\\mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.10.2\\com.alarminglish.app-main-37:\\mipmap-xhdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.10.2\\com.alarminglish.app-debug-35:\\drawable_btn_quiz.xml.flat",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.10.2\\com.alarminglish.app-main-37:\\drawable\\btn_quiz.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.10.2\\com.alarminglish.app-debug-35:\\mipmap-mdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.10.2\\com.alarminglish.app-main-37:\\mipmap-mdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.10.2\\com.alarminglish.app-debug-35:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.10.2\\com.alarminglish.app-main-37:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.10.2\\com.alarminglish.app-debug-35:\\mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.10.2\\com.alarminglish.app-main-37:\\mipmap-xxxhdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.10.2\\com.alarminglish.app-debug-35:\\mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.10.2\\com.alarminglish.app-main-37:\\mipmap-xxhdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.10.2\\com.alarminglish.app-debug-35:\\xml_file_paths.xml.flat",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.10.2\\com.alarminglish.app-main-37:\\xml\\file_paths.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.10.2\\com.alarminglish.app-debug-35:\\mipmap-hdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.10.2\\com.alarminglish.app-main-37:\\mipmap-hdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.10.2\\com.alarminglish.app-debug-35:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.10.2\\com.alarminglish.app-main-37:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.10.2\\com.alarminglish.app-debug-35:\\layout_activity_quiz.xml.flat",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.10.2\\com.alarminglish.app-main-37:\\layout\\activity_quiz.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.10.2\\com.alarminglish.app-debug-35:\\layout_overlay_quiz.xml.flat",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.10.2\\com.alarminglish.app-main-37:\\layout\\overlay_quiz.xml"
+    },
+    {
+        "merged": "C:\\Users\\oscar\\.gradle\\daemon\\8.10.2\\com.alarminglish.app-debug-35:\\layout_item_alarm.xml.flat",
+        "source": "C:\\Users\\oscar\\.gradle\\daemon\\8.10.2\\com.alarminglish.app-main-37:\\layout\\item_alarm.xml"
+    }
+]

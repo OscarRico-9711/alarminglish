@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="dark_bg">#1A1A2E</color>
+    <color name="accent_red">#E94560</color>
+    <color name="gold">#FFD700</color>
+    <color name="correct_green">#4CAF50</color>
+    <color name="wrong_red">#F44336</color>
+    <color name="card_dark">#16213E</color>
+    <color name="white">#FFFFFF</color>
+</resources>

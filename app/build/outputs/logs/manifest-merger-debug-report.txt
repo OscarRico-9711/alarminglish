@@ -1,0 +1,422 @@
+-- Merging decision tree log ---
+provider#androidx.core.content.FileProvider
+INJECTED from C:\Users\oscar\Desktop\AlarmInglish\app\src\main\AndroidManifest.xml:65:9-73:20
+	android:grantUriPermissions
+		ADDED from C:\Users\oscar\Desktop\AlarmInglish\app\src\main\AndroidManifest.xml:69:13-47
+	android:authorities
+		INJECTED from C:\Users\oscar\Desktop\AlarmInglish\app\src\main\AndroidManifest.xml
+		ADDED from C:\Users\oscar\Desktop\AlarmInglish\app\src\main\AndroidManifest.xml:67:13-64
+	android:exported
+		ADDED from C:\Users\oscar\Desktop\AlarmInglish\app\src\main\AndroidManifest.xml:68:13-37
+	android:name
+		ADDED from C:\Users\oscar\Desktop\AlarmInglish\app\src\main\AndroidManifest.xml:66:13-62
+manifest
+ADDED from C:\Users\oscar\Desktop\AlarmInglish\app\src\main\AndroidManifest.xml:2:1-76:12
+INJECTED from C:\Users\oscar\Desktop\AlarmInglish\app\src\main\AndroidManifest.xml:2:1-76:12
+INJECTED from C:\Users\oscar\Desktop\AlarmInglish\app\src\main\AndroidManifest.xml:2:1-76:12
+INJECTED from C:\Users\oscar\Desktop\AlarmInglish\app\src\main\AndroidManifest.xml:2:1-76:12
+MERGED from [androidx.databinding:viewbinding:8.7.3] C:\Users\oscar\.gradle\caches\8.10.2\transforms\104b4304953439f3d73f06c38ffacac1\transformed\viewbinding-8.7.3\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.material:material:1.12.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\20c60e4ae3963209d36ab1dba1addb2b\transformed\material-1.12.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.constraintlayout:constraintlayout:2.2.1] C:\Users\oscar\.gradle\caches\8.10.2\transforms\0dbee142ff6a8c6272c61e91b8908273\transformed\constraintlayout-2.2.1\AndroidManifest.xml:2:1-9:12
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\e3a48e5cb879eecb4a5fc53be78b722b\transformed\appcompat-resources-1.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.appcompat:appcompat:1.7.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\b258d9a73cd0f43e47209fc84751c115\transformed\appcompat-1.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\e9bbef4b1b9b2f079395108a88a01f35\transformed\emoji2-views-helper-1.3.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\2184a54abc5520276dee0913b1b14112\transformed\emoji2-1.3.0\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\a16c4e667682e66ea8076e16a774fd3c\transformed\viewpager2-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.fragment:fragment:1.5.4] C:\Users\oscar\.gradle\caches\8.10.2\transforms\2d11d8a823777d0ffc4abf4c3615b783\transformed\fragment-1.5.4\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.activity:activity:1.8.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\a5426d318936c0640816fa895857c808\transformed\activity-1.8.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\oscar\.gradle\caches\8.10.2\transforms\08abb7634dcb9685460c3c301653f776\transformed\drawerlayout-1.1.1\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\82034c844f0bb89e3304836d369a7625\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.transition:transition:1.5.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\f829e75ff70101a28451937e65a1f229\transformed\transition-1.5.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\f4264d83921a0f8f8a26aee749fff55c\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\a8979395ed456c345b9239ed47a6d781\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\cfe430f0284f9babf634eeae72575306\transformed\vectordrawable-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\05e26a1b160006b085e43d80fa66cf0c\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\072ad834c732ea97ae3928e8e459765e\transformed\loader-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\d24c7ce41a32d54416fd1929e21c8134\transformed\viewpager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\539ccac458b3e86539437e69b55522d4\transformed\recyclerview-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\92bc4e6bc6f552d6ab8cd53e953cd6ad\transformed\customview-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.core:core:1.15.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\b32c94ff66a5c01f1df11e3d5ca24784\transformed\core-1.15.0\AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\oscar\.gradle\caches\8.10.2\transforms\37e9b565d02e2832b44ff82cf3d786d1\transformed\savedstate-1.2.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.8.7] C:\Users\oscar\.gradle\caches\8.10.2\transforms\d77d0b7f4a0cca56a4d39e87c0c4c11b\transformed\lifecycle-livedata-core-ktx-2.8.7\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.8.7] C:\Users\oscar\.gradle\caches\8.10.2\transforms\66173d112223a3b51777ad055140cd22\transformed\lifecycle-viewmodel-2.8.7\AndroidManifest.xml:2:1-5:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.7] C:\Users\oscar\.gradle\caches\8.10.2\transforms\0637a010df350098ea53b194fc5b41e7\transformed\lifecycle-viewmodel-release\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.7] C:\Users\oscar\.gradle\caches\8.10.2\transforms\27ce3eb6bdda9419b938e01dfd47245d\transformed\lifecycle-runtime-release\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.8.7] C:\Users\oscar\.gradle\caches\8.10.2\transforms\198a7d32c3b810056e91562e0e7c1972\transformed\lifecycle-livedata-2.8.7\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\oscar\.gradle\caches\8.10.2\transforms\4022e8c7967f27694c11c75f1bf93789\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.7] C:\Users\oscar\.gradle\caches\8.10.2\transforms\5682ea2a6679673cc93b0a8b555430da\transformed\lifecycle-livedata-core-2.8.7\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.7] C:\Users\oscar\.gradle\caches\8.10.2\transforms\5beeac35af91efe91f701e0b864a7de8\transformed\lifecycle-runtime-ktx-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.7] C:\Users\oscar\.gradle\caches\8.10.2\transforms\e15256ef91c79aa31c5338faa6aa91a9\transformed\lifecycle-viewmodel-savedstate-2.8.7\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core-ktx:1.15.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\264caca841089fcf10463e211a6fd51f\transformed\core-ktx-1.15.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.github.ankidroid:Anki-Android:api-v1.1.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\8e95641857eb717cada95c84a0e0743f\transformed\Anki-Android-api-v1.1.0\AndroidManifest.xml:2:1-18:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\e0d1080e0995513e2e673cf11e502dfd\transformed\cursoradapter-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\b0c173b14ec54dc8353d9e798b2ff77f\transformed\cardview-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\0303838f8c28e54b17ea94c6ba07cc95\transformed\profileinstaller-1.4.0\AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\5ed729b282e87459f45fee4ced8c3f1b\transformed\interpolator-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\oscar\.gradle\caches\8.10.2\transforms\b7b82f3fedb37a36942f5e9f0a581247\transformed\startup-runtime-1.1.1\AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.2.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\8288e3f3546d89fb8aed077ad95000a0\transformed\tracing-1.2.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\oscar\.gradle\caches\8.10.2\transforms\9e40ae4e789f047db519e4c7e4a447ed\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\319d88d2dc52662ec502a5d51bda9d22\transformed\documentfile-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\c1ffc2a89ac3670b32cda44493e5cf71\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.print:print:1.0.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\b8519a7392efed551988776404d38b61\transformed\print-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\9738e450122fd5c53d6c61887c6bc881\transformed\core-runtime-2.2.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] C:\Users\oscar\.gradle\caches\8.10.2\transforms\c9d4c64375b4398505f738e4a16af158\transformed\annotation-experimental-1.4.1\AndroidManifest.xml:2:1-7:12
+	package
+		INJECTED from C:\Users\oscar\Desktop\AlarmInglish\app\src\main\AndroidManifest.xml
+	android:versionName
+		INJECTED from C:\Users\oscar\Desktop\AlarmInglish\app\src\main\AndroidManifest.xml
+	android:versionCode
+		INJECTED from C:\Users\oscar\Desktop\AlarmInglish\app\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from C:\Users\oscar\Desktop\AlarmInglish\app\src\main\AndroidManifest.xml:2:11-69
+uses-permission#com.ichi2.anki.permission.READ_WRITE_DATABASE
+ADDED from C:\Users\oscar\Desktop\AlarmInglish\app\src\main\AndroidManifest.xml:4:5-85
+MERGED from [com.github.ankidroid:Anki-Android:api-v1.1.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\8e95641857eb717cada95c84a0e0743f\transformed\Anki-Android-api-v1.1.0\AndroidManifest.xml:11:5-85
+MERGED from [com.github.ankidroid:Anki-Android:api-v1.1.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\8e95641857eb717cada95c84a0e0743f\transformed\Anki-Android-api-v1.1.0\AndroidManifest.xml:11:5-85
+	android:name
+		ADDED from C:\Users\oscar\Desktop\AlarmInglish\app\src\main\AndroidManifest.xml:4:22-82
+uses-permission#android.permission.SCHEDULE_EXACT_ALARM
+ADDED from C:\Users\oscar\Desktop\AlarmInglish\app\src\main\AndroidManifest.xml:5:5-79
+	android:name
+		ADDED from C:\Users\oscar\Desktop\AlarmInglish\app\src\main\AndroidManifest.xml:5:22-76
+uses-permission#android.permission.USE_EXACT_ALARM
+ADDED from C:\Users\oscar\Desktop\AlarmInglish\app\src\main\AndroidManifest.xml:6:5-74
+	android:name
+		ADDED from C:\Users\oscar\Desktop\AlarmInglish\app\src\main\AndroidManifest.xml:6:22-71
+uses-permission#android.permission.VIBRATE
+ADDED from C:\Users\oscar\Desktop\AlarmInglish\app\src\main\AndroidManifest.xml:7:5-66
+	android:name
+		ADDED from C:\Users\oscar\Desktop\AlarmInglish\app\src\main\AndroidManifest.xml:7:22-63
+uses-permission#android.permission.FOREGROUND_SERVICE
+ADDED from C:\Users\oscar\Desktop\AlarmInglish\app\src\main\AndroidManifest.xml:8:5-77
+	android:name
+		ADDED from C:\Users\oscar\Desktop\AlarmInglish\app\src\main\AndroidManifest.xml:8:22-74
+uses-permission#android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK
+ADDED from C:\Users\oscar\Desktop\AlarmInglish\app\src\main\AndroidManifest.xml:9:5-92
+	android:name
+		ADDED from C:\Users\oscar\Desktop\AlarmInglish\app\src\main\AndroidManifest.xml:9:22-89
+uses-permission#android.permission.POST_NOTIFICATIONS
+ADDED from C:\Users\oscar\Desktop\AlarmInglish\app\src\main\AndroidManifest.xml:10:5-77
+	android:name
+		ADDED from C:\Users\oscar\Desktop\AlarmInglish\app\src\main\AndroidManifest.xml:10:22-74
+uses-permission#android.permission.WAKE_LOCK
+ADDED from C:\Users\oscar\Desktop\AlarmInglish\app\src\main\AndroidManifest.xml:11:5-68
+	android:name
+		ADDED from C:\Users\oscar\Desktop\AlarmInglish\app\src\main\AndroidManifest.xml:11:22-65
+uses-permission#android.permission.USE_FULL_SCREEN_INTENT
+ADDED from C:\Users\oscar\Desktop\AlarmInglish\app\src\main\AndroidManifest.xml:12:5-81
+	android:name
+		ADDED from C:\Users\oscar\Desktop\AlarmInglish\app\src\main\AndroidManifest.xml:12:22-78
+uses-permission#android.permission.RECEIVE_BOOT_COMPLETED
+ADDED from C:\Users\oscar\Desktop\AlarmInglish\app\src\main\AndroidManifest.xml:13:5-81
+	android:name
+		ADDED from C:\Users\oscar\Desktop\AlarmInglish\app\src\main\AndroidManifest.xml:13:22-78
+uses-permission#android.permission.SYSTEM_ALERT_WINDOW
+ADDED from C:\Users\oscar\Desktop\AlarmInglish\app\src\main\AndroidManifest.xml:14:5-78
+	android:name
+		ADDED from C:\Users\oscar\Desktop\AlarmInglish\app\src\main\AndroidManifest.xml:14:22-75
+uses-permission#android.permission.INTERNET
+ADDED from C:\Users\oscar\Desktop\AlarmInglish\app\src\main\AndroidManifest.xml:15:5-67
+	android:name
+		ADDED from C:\Users\oscar\Desktop\AlarmInglish\app\src\main\AndroidManifest.xml:15:22-64
+queries
+ADDED from C:\Users\oscar\Desktop\AlarmInglish\app\src\main\AndroidManifest.xml:17:5-20:15
+package#com.ichi2.anki
+ADDED from C:\Users\oscar\Desktop\AlarmInglish\app\src\main\AndroidManifest.xml:18:9-50
+	android:name
+		ADDED from C:\Users\oscar\Desktop\AlarmInglish\app\src\main\AndroidManifest.xml:18:18-47
+package#com.example.quickanki
+ADDED from C:\Users\oscar\Desktop\AlarmInglish\app\src\main\AndroidManifest.xml:19:9-57
+	android:name
+		ADDED from C:\Users\oscar\Desktop\AlarmInglish\app\src\main\AndroidManifest.xml:19:18-54
+application
+ADDED from C:\Users\oscar\Desktop\AlarmInglish\app\src\main\AndroidManifest.xml:22:5-75:19
+INJECTED from C:\Users\oscar\Desktop\AlarmInglish\app\src\main\AndroidManifest.xml:22:5-75:19
+MERGED from [com.google.android.material:material:1.12.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\20c60e4ae3963209d36ab1dba1addb2b\transformed\material-1.12.0\AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.material:material:1.12.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\20c60e4ae3963209d36ab1dba1addb2b\transformed\material-1.12.0\AndroidManifest.xml:22:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.2.1] C:\Users\oscar\.gradle\caches\8.10.2\transforms\0dbee142ff6a8c6272c61e91b8908273\transformed\constraintlayout-2.2.1\AndroidManifest.xml:7:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.2.1] C:\Users\oscar\.gradle\caches\8.10.2\transforms\0dbee142ff6a8c6272c61e91b8908273\transformed\constraintlayout-2.2.1\AndroidManifest.xml:7:5-20
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\2184a54abc5520276dee0913b1b14112\transformed\emoji2-1.3.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\2184a54abc5520276dee0913b1b14112\transformed\emoji2-1.3.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.15.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\b32c94ff66a5c01f1df11e3d5ca24784\transformed\core-1.15.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.15.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\b32c94ff66a5c01f1df11e3d5ca24784\transformed\core-1.15.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\oscar\.gradle\caches\8.10.2\transforms\4022e8c7967f27694c11c75f1bf93789\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\oscar\.gradle\caches\8.10.2\transforms\4022e8c7967f27694c11c75f1bf93789\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:23:5-33:19
+MERGED from [com.github.ankidroid:Anki-Android:api-v1.1.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\8e95641857eb717cada95c84a0e0743f\transformed\Anki-Android-api-v1.1.0\AndroidManifest.xml:13:5-16:19
+MERGED from [com.github.ankidroid:Anki-Android:api-v1.1.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\8e95641857eb717cada95c84a0e0743f\transformed\Anki-Android-api-v1.1.0\AndroidManifest.xml:13:5-16:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\0303838f8c28e54b17ea94c6ba07cc95\transformed\profileinstaller-1.4.0\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\0303838f8c28e54b17ea94c6ba07cc95\transformed\profileinstaller-1.4.0\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\oscar\.gradle\caches\8.10.2\transforms\b7b82f3fedb37a36942f5e9f0a581247\transformed\startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\oscar\.gradle\caches\8.10.2\transforms\b7b82f3fedb37a36942f5e9f0a581247\transformed\startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\oscar\.gradle\caches\8.10.2\transforms\9e40ae4e789f047db519e4c7e4a447ed\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\oscar\.gradle\caches\8.10.2\transforms\9e40ae4e789f047db519e4c7e4a447ed\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+	android:extractNativeLibs
+		INJECTED from C:\Users\oscar\Desktop\AlarmInglish\app\src\main\AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.15.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\b32c94ff66a5c01f1df11e3d5ca24784\transformed\core-1.15.0\AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from C:\Users\oscar\Desktop\AlarmInglish\app\src\main\AndroidManifest.xml:26:9-35
+	android:label
+		ADDED from C:\Users\oscar\Desktop\AlarmInglish\app\src\main\AndroidManifest.xml:25:9-41
+	android:icon
+		ADDED from C:\Users\oscar\Desktop\AlarmInglish\app\src\main\AndroidManifest.xml:24:9-43
+	android:allowBackup
+		ADDED from C:\Users\oscar\Desktop\AlarmInglish\app\src\main\AndroidManifest.xml:23:9-35
+	android:theme
+		ADDED from C:\Users\oscar\Desktop\AlarmInglish\app\src\main\AndroidManifest.xml:27:9-50
+activity#com.alarminglish.MainActivity
+ADDED from C:\Users\oscar\Desktop\AlarmInglish\app\src\main\AndroidManifest.xml:29:9-37:20
+	android:launchMode
+		ADDED from C:\Users\oscar\Desktop\AlarmInglish\app\src\main\AndroidManifest.xml:32:13-43
+	android:exported
+		ADDED from C:\Users\oscar\Desktop\AlarmInglish\app\src\main\AndroidManifest.xml:31:13-36
+	android:name
+		ADDED from C:\Users\oscar\Desktop\AlarmInglish\app\src\main\AndroidManifest.xml:30:13-41
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from C:\Users\oscar\Desktop\AlarmInglish\app\src\main\AndroidManifest.xml:33:13-36:29
+action#android.intent.action.MAIN
+ADDED from C:\Users\oscar\Desktop\AlarmInglish\app\src\main\AndroidManifest.xml:34:17-69
+	android:name
+		ADDED from C:\Users\oscar\Desktop\AlarmInglish\app\src\main\AndroidManifest.xml:34:25-66
+category#android.intent.category.LAUNCHER
+ADDED from C:\Users\oscar\Desktop\AlarmInglish\app\src\main\AndroidManifest.xml:35:17-77
+	android:name
+		ADDED from C:\Users\oscar\Desktop\AlarmInglish\app\src\main\AndroidManifest.xml:35:27-74
+activity#com.alarminglish.QuizActivity
+ADDED from C:\Users\oscar\Desktop\AlarmInglish\app\src\main\AndroidManifest.xml:39:9-46:46
+	android:turnScreenOn
+		ADDED from C:\Users\oscar\Desktop\AlarmInglish\app\src\main\AndroidManifest.xml:43:13-40
+	android:excludeFromRecents
+		ADDED from C:\Users\oscar\Desktop\AlarmInglish\app\src\main\AndroidManifest.xml:45:13-46
+	android:showWhenLocked
+		ADDED from C:\Users\oscar\Desktop\AlarmInglish\app\src\main\AndroidManifest.xml:42:13-42
+	android:showForAllUsers
+		ADDED from C:\Users\oscar\Desktop\AlarmInglish\app\src\main\AndroidManifest.xml:46:13-43
+	android:launchMode
+		ADDED from C:\Users\oscar\Desktop\AlarmInglish\app\src\main\AndroidManifest.xml:44:13-48
+	android:exported
+		ADDED from C:\Users\oscar\Desktop\AlarmInglish\app\src\main\AndroidManifest.xml:41:13-37
+	android:name
+		ADDED from C:\Users\oscar\Desktop\AlarmInglish\app\src\main\AndroidManifest.xml:40:13-41
+receiver#com.alarminglish.AlarmReceiver
+ADDED from C:\Users\oscar\Desktop\AlarmInglish\app\src\main\AndroidManifest.xml:48:9-50:40
+	android:exported
+		ADDED from C:\Users\oscar\Desktop\AlarmInglish\app\src\main\AndroidManifest.xml:50:13-37
+	android:name
+		ADDED from C:\Users\oscar\Desktop\AlarmInglish\app\src\main\AndroidManifest.xml:49:13-42
+receiver#com.alarminglish.BootReceiver
+ADDED from C:\Users\oscar\Desktop\AlarmInglish\app\src\main\AndroidManifest.xml:52:9-58:20
+	android:exported
+		ADDED from C:\Users\oscar\Desktop\AlarmInglish\app\src\main\AndroidManifest.xml:54:13-36
+	android:name
+		ADDED from C:\Users\oscar\Desktop\AlarmInglish\app\src\main\AndroidManifest.xml:53:13-41
+intent-filter#action:name:android.intent.action.BOOT_COMPLETED
+ADDED from C:\Users\oscar\Desktop\AlarmInglish\app\src\main\AndroidManifest.xml:55:13-57:29
+action#android.intent.action.BOOT_COMPLETED
+ADDED from C:\Users\oscar\Desktop\AlarmInglish\app\src\main\AndroidManifest.xml:56:17-79
+	android:name
+		ADDED from C:\Users\oscar\Desktop\AlarmInglish\app\src\main\AndroidManifest.xml:56:25-76
+service#com.alarminglish.AlarmService
+ADDED from C:\Users\oscar\Desktop\AlarmInglish\app\src\main\AndroidManifest.xml:60:9-63:61
+	android:exported
+		ADDED from C:\Users\oscar\Desktop\AlarmInglish\app\src\main\AndroidManifest.xml:62:13-37
+	android:foregroundServiceType
+		ADDED from C:\Users\oscar\Desktop\AlarmInglish\app\src\main\AndroidManifest.xml:63:13-58
+	android:name
+		ADDED from C:\Users\oscar\Desktop\AlarmInglish\app\src\main\AndroidManifest.xml:61:13-41
+meta-data#android.support.FILE_PROVIDER_PATHS
+ADDED from C:\Users\oscar\Desktop\AlarmInglish\app\src\main\AndroidManifest.xml:70:13-72:54
+	android:resource
+		ADDED from C:\Users\oscar\Desktop\AlarmInglish\app\src\main\AndroidManifest.xml:72:17-51
+	android:name
+		ADDED from C:\Users\oscar\Desktop\AlarmInglish\app\src\main\AndroidManifest.xml:71:17-67
+uses-sdk
+INJECTED from C:\Users\oscar\Desktop\AlarmInglish\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from C:\Users\oscar\Desktop\AlarmInglish\app\src\main\AndroidManifest.xml
+INJECTED from C:\Users\oscar\Desktop\AlarmInglish\app\src\main\AndroidManifest.xml
+MERGED from [androidx.databinding:viewbinding:8.7.3] C:\Users\oscar\.gradle\caches\8.10.2\transforms\104b4304953439f3d73f06c38ffacac1\transformed\viewbinding-8.7.3\AndroidManifest.xml:5:5-44
+MERGED from [androidx.databinding:viewbinding:8.7.3] C:\Users\oscar\.gradle\caches\8.10.2\transforms\104b4304953439f3d73f06c38ffacac1\transformed\viewbinding-8.7.3\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.material:material:1.12.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\20c60e4ae3963209d36ab1dba1addb2b\transformed\material-1.12.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.material:material:1.12.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\20c60e4ae3963209d36ab1dba1addb2b\transformed\material-1.12.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.constraintlayout:constraintlayout:2.2.1] C:\Users\oscar\.gradle\caches\8.10.2\transforms\0dbee142ff6a8c6272c61e91b8908273\transformed\constraintlayout-2.2.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.constraintlayout:constraintlayout:2.2.1] C:\Users\oscar\.gradle\caches\8.10.2\transforms\0dbee142ff6a8c6272c61e91b8908273\transformed\constraintlayout-2.2.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\e3a48e5cb879eecb4a5fc53be78b722b\transformed\appcompat-resources-1.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\e3a48e5cb879eecb4a5fc53be78b722b\transformed\appcompat-resources-1.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat:1.7.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\b258d9a73cd0f43e47209fc84751c115\transformed\appcompat-1.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat:1.7.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\b258d9a73cd0f43e47209fc84751c115\transformed\appcompat-1.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\e9bbef4b1b9b2f079395108a88a01f35\transformed\emoji2-views-helper-1.3.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\e9bbef4b1b9b2f079395108a88a01f35\transformed\emoji2-views-helper-1.3.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\2184a54abc5520276dee0913b1b14112\transformed\emoji2-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\2184a54abc5520276dee0913b1b14112\transformed\emoji2-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\a16c4e667682e66ea8076e16a774fd3c\transformed\viewpager2-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\a16c4e667682e66ea8076e16a774fd3c\transformed\viewpager2-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.5.4] C:\Users\oscar\.gradle\caches\8.10.2\transforms\2d11d8a823777d0ffc4abf4c3615b783\transformed\fragment-1.5.4\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.5.4] C:\Users\oscar\.gradle\caches\8.10.2\transforms\2d11d8a823777d0ffc4abf4c3615b783\transformed\fragment-1.5.4\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.activity:activity:1.8.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\a5426d318936c0640816fa895857c808\transformed\activity-1.8.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.8.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\a5426d318936c0640816fa895857c808\transformed\activity-1.8.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\oscar\.gradle\caches\8.10.2\transforms\08abb7634dcb9685460c3c301653f776\transformed\drawerlayout-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\oscar\.gradle\caches\8.10.2\transforms\08abb7634dcb9685460c3c301653f776\transformed\drawerlayout-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\82034c844f0bb89e3304836d369a7625\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\82034c844f0bb89e3304836d369a7625\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.transition:transition:1.5.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\f829e75ff70101a28451937e65a1f229\transformed\transition-1.5.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.transition:transition:1.5.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\f829e75ff70101a28451937e65a1f229\transformed\transition-1.5.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\f4264d83921a0f8f8a26aee749fff55c\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\f4264d83921a0f8f8a26aee749fff55c\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\a8979395ed456c345b9239ed47a6d781\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\a8979395ed456c345b9239ed47a6d781\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\cfe430f0284f9babf634eeae72575306\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\cfe430f0284f9babf634eeae72575306\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\05e26a1b160006b085e43d80fa66cf0c\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\05e26a1b160006b085e43d80fa66cf0c\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\072ad834c732ea97ae3928e8e459765e\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\072ad834c732ea97ae3928e8e459765e\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\d24c7ce41a32d54416fd1929e21c8134\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\d24c7ce41a32d54416fd1929e21c8134\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\539ccac458b3e86539437e69b55522d4\transformed\recyclerview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\539ccac458b3e86539437e69b55522d4\transformed\recyclerview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\92bc4e6bc6f552d6ab8cd53e953cd6ad\transformed\customview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\92bc4e6bc6f552d6ab8cd53e953cd6ad\transformed\customview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core:1.15.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\b32c94ff66a5c01f1df11e3d5ca24784\transformed\core-1.15.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.15.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\b32c94ff66a5c01f1df11e3d5ca24784\transformed\core-1.15.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\oscar\.gradle\caches\8.10.2\transforms\37e9b565d02e2832b44ff82cf3d786d1\transformed\savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\oscar\.gradle\caches\8.10.2\transforms\37e9b565d02e2832b44ff82cf3d786d1\transformed\savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.8.7] C:\Users\oscar\.gradle\caches\8.10.2\transforms\d77d0b7f4a0cca56a4d39e87c0c4c11b\transformed\lifecycle-livedata-core-ktx-2.8.7\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.8.7] C:\Users\oscar\.gradle\caches\8.10.2\transforms\d77d0b7f4a0cca56a4d39e87c0c4c11b\transformed\lifecycle-livedata-core-ktx-2.8.7\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.8.7] C:\Users\oscar\.gradle\caches\8.10.2\transforms\66173d112223a3b51777ad055140cd22\transformed\lifecycle-viewmodel-2.8.7\AndroidManifest.xml:4:5-43
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.8.7] C:\Users\oscar\.gradle\caches\8.10.2\transforms\66173d112223a3b51777ad055140cd22\transformed\lifecycle-viewmodel-2.8.7\AndroidManifest.xml:4:5-43
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.7] C:\Users\oscar\.gradle\caches\8.10.2\transforms\0637a010df350098ea53b194fc5b41e7\transformed\lifecycle-viewmodel-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.7] C:\Users\oscar\.gradle\caches\8.10.2\transforms\0637a010df350098ea53b194fc5b41e7\transformed\lifecycle-viewmodel-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.7] C:\Users\oscar\.gradle\caches\8.10.2\transforms\27ce3eb6bdda9419b938e01dfd47245d\transformed\lifecycle-runtime-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.7] C:\Users\oscar\.gradle\caches\8.10.2\transforms\27ce3eb6bdda9419b938e01dfd47245d\transformed\lifecycle-runtime-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.8.7] C:\Users\oscar\.gradle\caches\8.10.2\transforms\198a7d32c3b810056e91562e0e7c1972\transformed\lifecycle-livedata-2.8.7\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.8.7] C:\Users\oscar\.gradle\caches\8.10.2\transforms\198a7d32c3b810056e91562e0e7c1972\transformed\lifecycle-livedata-2.8.7\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\oscar\.gradle\caches\8.10.2\transforms\4022e8c7967f27694c11c75f1bf93789\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\oscar\.gradle\caches\8.10.2\transforms\4022e8c7967f27694c11c75f1bf93789\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.7] C:\Users\oscar\.gradle\caches\8.10.2\transforms\5682ea2a6679673cc93b0a8b555430da\transformed\lifecycle-livedata-core-2.8.7\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.7] C:\Users\oscar\.gradle\caches\8.10.2\transforms\5682ea2a6679673cc93b0a8b555430da\transformed\lifecycle-livedata-core-2.8.7\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.7] C:\Users\oscar\.gradle\caches\8.10.2\transforms\5beeac35af91efe91f701e0b864a7de8\transformed\lifecycle-runtime-ktx-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.7] C:\Users\oscar\.gradle\caches\8.10.2\transforms\5beeac35af91efe91f701e0b864a7de8\transformed\lifecycle-runtime-ktx-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.7] C:\Users\oscar\.gradle\caches\8.10.2\transforms\e15256ef91c79aa31c5338faa6aa91a9\transformed\lifecycle-viewmodel-savedstate-2.8.7\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.7] C:\Users\oscar\.gradle\caches\8.10.2\transforms\e15256ef91c79aa31c5338faa6aa91a9\transformed\lifecycle-viewmodel-savedstate-2.8.7\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core-ktx:1.15.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\264caca841089fcf10463e211a6fd51f\transformed\core-ktx-1.15.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.15.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\264caca841089fcf10463e211a6fd51f\transformed\core-ktx-1.15.0\AndroidManifest.xml:5:5-44
+MERGED from [com.github.ankidroid:Anki-Android:api-v1.1.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\8e95641857eb717cada95c84a0e0743f\transformed\Anki-Android-api-v1.1.0\AndroidManifest.xml:7:5-9:41
+MERGED from [com.github.ankidroid:Anki-Android:api-v1.1.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\8e95641857eb717cada95c84a0e0743f\transformed\Anki-Android-api-v1.1.0\AndroidManifest.xml:7:5-9:41
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\e0d1080e0995513e2e673cf11e502dfd\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\e0d1080e0995513e2e673cf11e502dfd\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\b0c173b14ec54dc8353d9e798b2ff77f\transformed\cardview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\b0c173b14ec54dc8353d9e798b2ff77f\transformed\cardview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\0303838f8c28e54b17ea94c6ba07cc95\transformed\profileinstaller-1.4.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\0303838f8c28e54b17ea94c6ba07cc95\transformed\profileinstaller-1.4.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\5ed729b282e87459f45fee4ced8c3f1b\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\5ed729b282e87459f45fee4ced8c3f1b\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\oscar\.gradle\caches\8.10.2\transforms\b7b82f3fedb37a36942f5e9f0a581247\transformed\startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\oscar\.gradle\caches\8.10.2\transforms\b7b82f3fedb37a36942f5e9f0a581247\transformed\startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.2.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\8288e3f3546d89fb8aed077ad95000a0\transformed\tracing-1.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.tracing:tracing:1.2.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\8288e3f3546d89fb8aed077ad95000a0\transformed\tracing-1.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\oscar\.gradle\caches\8.10.2\transforms\9e40ae4e789f047db519e4c7e4a447ed\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\oscar\.gradle\caches\8.10.2\transforms\9e40ae4e789f047db519e4c7e4a447ed\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\319d88d2dc52662ec502a5d51bda9d22\transformed\documentfile-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\319d88d2dc52662ec502a5d51bda9d22\transformed\documentfile-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\c1ffc2a89ac3670b32cda44493e5cf71\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\c1ffc2a89ac3670b32cda44493e5cf71\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\b8519a7392efed551988776404d38b61\transformed\print-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\b8519a7392efed551988776404d38b61\transformed\print-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\9738e450122fd5c53d6c61887c6bc881\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\9738e450122fd5c53d6c61887c6bc881\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] C:\Users\oscar\.gradle\caches\8.10.2\transforms\c9d4c64375b4398505f738e4a16af158\transformed\annotation-experimental-1.4.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] C:\Users\oscar\.gradle\caches\8.10.2\transforms\c9d4c64375b4398505f738e4a16af158\transformed\annotation-experimental-1.4.1\AndroidManifest.xml:5:5-44
+	android:targetSdkVersion
+		INJECTED from C:\Users\oscar\Desktop\AlarmInglish\app\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from C:\Users\oscar\Desktop\AlarmInglish\app\src\main\AndroidManifest.xml
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\2184a54abc5520276dee0913b1b14112\transformed\emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\oscar\.gradle\caches\8.10.2\transforms\4022e8c7967f27694c11c75f1bf93789\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\oscar\.gradle\caches\8.10.2\transforms\4022e8c7967f27694c11c75f1bf93789\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\0303838f8c28e54b17ea94c6ba07cc95\transformed\profileinstaller-1.4.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\0303838f8c28e54b17ea94c6ba07cc95\transformed\profileinstaller-1.4.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\oscar\.gradle\caches\8.10.2\transforms\b7b82f3fedb37a36942f5e9f0a581247\transformed\startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\oscar\.gradle\caches\8.10.2\transforms\b7b82f3fedb37a36942f5e9f0a581247\transformed\startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\2184a54abc5520276dee0913b1b14112\transformed\emoji2-1.3.0\AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\2184a54abc5520276dee0913b1b14112\transformed\emoji2-1.3.0\AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\2184a54abc5520276dee0913b1b14112\transformed\emoji2-1.3.0\AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\2184a54abc5520276dee0913b1b14112\transformed\emoji2-1.3.0\AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\2184a54abc5520276dee0913b1b14112\transformed\emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\2184a54abc5520276dee0913b1b14112\transformed\emoji2-1.3.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\2184a54abc5520276dee0913b1b14112\transformed\emoji2-1.3.0\AndroidManifest.xml:30:17-75
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.15.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\b32c94ff66a5c01f1df11e3d5ca24784\transformed\core-1.15.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.15.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\b32c94ff66a5c01f1df11e3d5ca24784\transformed\core-1.15.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.15.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\b32c94ff66a5c01f1df11e3d5ca24784\transformed\core-1.15.0\AndroidManifest.xml:23:9-81
+permission#com.alarminglish.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.15.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\b32c94ff66a5c01f1df11e3d5ca24784\transformed\core-1.15.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.15.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\b32c94ff66a5c01f1df11e3d5ca24784\transformed\core-1.15.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.15.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\b32c94ff66a5c01f1df11e3d5ca24784\transformed\core-1.15.0\AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.15.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\b32c94ff66a5c01f1df11e3d5ca24784\transformed\core-1.15.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.15.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\b32c94ff66a5c01f1df11e3d5ca24784\transformed\core-1.15.0\AndroidManifest.xml:26:22-94
+uses-permission#com.alarminglish.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.15.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\b32c94ff66a5c01f1df11e3d5ca24784\transformed\core-1.15.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.15.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\b32c94ff66a5c01f1df11e3d5ca24784\transformed\core-1.15.0\AndroidManifest.xml:26:22-94
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\oscar\.gradle\caches\8.10.2\transforms\4022e8c7967f27694c11c75f1bf93789\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\oscar\.gradle\caches\8.10.2\transforms\4022e8c7967f27694c11c75f1bf93789\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\oscar\.gradle\caches\8.10.2\transforms\4022e8c7967f27694c11c75f1bf93789\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:30:17-78
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\0303838f8c28e54b17ea94c6ba07cc95\transformed\profileinstaller-1.4.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\0303838f8c28e54b17ea94c6ba07cc95\transformed\profileinstaller-1.4.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\0303838f8c28e54b17ea94c6ba07cc95\transformed\profileinstaller-1.4.0\AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\0303838f8c28e54b17ea94c6ba07cc95\transformed\profileinstaller-1.4.0\AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\0303838f8c28e54b17ea94c6ba07cc95\transformed\profileinstaller-1.4.0\AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\0303838f8c28e54b17ea94c6ba07cc95\transformed\profileinstaller-1.4.0\AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\0303838f8c28e54b17ea94c6ba07cc95\transformed\profileinstaller-1.4.0\AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\0303838f8c28e54b17ea94c6ba07cc95\transformed\profileinstaller-1.4.0\AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\0303838f8c28e54b17ea94c6ba07cc95\transformed\profileinstaller-1.4.0\AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\0303838f8c28e54b17ea94c6ba07cc95\transformed\profileinstaller-1.4.0\AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\0303838f8c28e54b17ea94c6ba07cc95\transformed\profileinstaller-1.4.0\AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\0303838f8c28e54b17ea94c6ba07cc95\transformed\profileinstaller-1.4.0\AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\0303838f8c28e54b17ea94c6ba07cc95\transformed\profileinstaller-1.4.0\AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\0303838f8c28e54b17ea94c6ba07cc95\transformed\profileinstaller-1.4.0\AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\0303838f8c28e54b17ea94c6ba07cc95\transformed\profileinstaller-1.4.0\AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\0303838f8c28e54b17ea94c6ba07cc95\transformed\profileinstaller-1.4.0\AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\0303838f8c28e54b17ea94c6ba07cc95\transformed\profileinstaller-1.4.0\AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\0303838f8c28e54b17ea94c6ba07cc95\transformed\profileinstaller-1.4.0\AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\0303838f8c28e54b17ea94c6ba07cc95\transformed\profileinstaller-1.4.0\AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\0303838f8c28e54b17ea94c6ba07cc95\transformed\profileinstaller-1.4.0\AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\oscar\.gradle\caches\8.10.2\transforms\0303838f8c28e54b17ea94c6ba07cc95\transformed\profileinstaller-1.4.0\AndroidManifest.xml:50:25-92

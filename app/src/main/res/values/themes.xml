@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.AlarmInglish" parent="Theme.MaterialComponents.NoActionBar">
+        <item name="colorPrimary">#E94560</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorPrimaryVariant">#C23152</item>
+        <item name="colorSecondary">#FFD700</item>
+        <item name="colorOnSecondary">#1A1A2E</item>
+        <item name="android:colorBackground">#1A1A2E</item>
+        <item name="android:statusBarColor">#0F0F23</item>
+        <item name="android:navigationBarColor">#0F0F23</item>
+        <item name="android:windowShowWallpaper">false</item>
+        <item name="android:windowBackground">@color/dark_bg</item>
+    </style>
+</resources>
