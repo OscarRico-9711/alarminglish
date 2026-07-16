@@ -730,6 +730,37 @@ for item in EXTRA:
         "hint": hint
     })
 
+# Import from Anki vocabulary pool
+ANKI_POOL = r"C:\Users\oscar\.config\opencode\resources\anki_vocabulary_pool.json"
+if os.path.exists(ANKI_POOL):
+    with open(ANKI_POOL, encoding="utf-8") as f:
+        anki_words = json.load(f)
+
+    existing = {w["word"].lower().strip() for w in words}
+    new_from_anki = 0
+    merged_examples = 0
+    for aw in anki_words:
+        key = aw["word"].lower().strip()
+        if key in existing:
+            # Merge example from Anki if existing one is empty
+            for w in words:
+                if w["word"].lower().strip() == key and not w.get("example", "").strip() and aw.get("example", "").strip():
+                    w["example"] = aw["example"]
+                    merged_examples += 1
+                    break
+        else:
+            words.append({
+                "word": aw["word"],
+                "type": aw["type"],
+                "correct": aw["correct"],
+                "level": aw.get("level", "C1"),
+                "hint": aw.get("hint", ""),
+                "example": aw.get("example", "")
+            })
+            new_from_anki += 1
+            existing.add(key)
+    print(f"Imported {new_from_anki} new words from Anki pool, merged examples on {merged_examples} existing")
+
 # Deduplicate by word
 seen = set()
 deduped = []

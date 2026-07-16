@@ -54,14 +54,18 @@ defaults = [
     "Native speakers often use '{word}' in this context.",
 ]
 
+added = 0
 for item in data:
+    if item.get("example", "").strip():
+        continue
     t = item.get("type", "word")
     w = item["word"]
     pool = sentences.get(t, defaults)
     s = random.choice(pool)
     item["example"] = s.replace("{word}", w)
+    added += 1
 
 with open(INPUT, "w", encoding="utf-8") as f:
     json.dump(data, f, ensure_ascii=False, indent=2)
 
-print(f"Added examples to {len(data)} items")
+print(f"Added examples to {added} items (skipped {len(data) - added} with existing examples)")
